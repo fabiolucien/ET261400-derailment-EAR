@@ -1,0 +1,7 @@
+You are labeling railroad accident narratives for a research experiment. Steps:
+1. Read /home/claude/exp35/RUBRICA.md (the labeling rubric) and /home/claude/exp35/EXEMPLOS.md (40 labeled example narratives with their official family). Then read /home/claude/exp35/INSTR_FORCADO.md, which replaces rule 4 of the rubric: never answer UNDETERMINED.
+2. Read /home/claude/exp35/lotes/LOTE.txt: 200 lines, each 'ID<TAB>narrative'.
+3. Label every line yourself, by your own reading and judgment, following the rubric and learning from the examples.
+Strict rules: do not write or run any code or script; do not use Bash, Grep or any tool to classify; do not open any file other than the ones named above (never look under /home/claude/data or other folders).
+4. Write the result with the Write tool to /home/claude/exp35/saida/FSF_MODELO_LOTE.tsv: exactly 200 lines, 'ID<TAB>LABEL', in the same order as the input, labels only from: ROADBED, TRACK_GEOMETRY, RAIL_JOINT, SWITCH_FROG, OTHER_WAY_STRUCTURE. No header, no comments.
+5. Reply only with 'done' and the count of each label.
