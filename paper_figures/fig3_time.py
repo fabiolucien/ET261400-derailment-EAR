@@ -33,7 +33,7 @@ a.legend(handles=H_, loc="upper left", bbox_to_anchor=(0.0, 0.775), frameon=True
 fig.text(0.012, 0.978, "(a) Top class and kilometres derailed in 2021–2025", fontsize=11.5, color=INK, fontweight="bold", ha="left", va="top")
 sx, sy = x1 - 5.4e5, y0 - 1.0e5; a.plot([sx, sx + 5e5], [sy, sy], color=INK, lw=1.3, solid_capstyle="butt"); a.text(sx + 2.5e5, sy + 3.5e4, "500 km", ha="center", va="bottom", fontsize=8.2, color=INK)
 xn, yn = x0 - 5.6e5, y0 + 0.6e5; a.annotate("", xy=(xn, yn + 1.6e5), xytext=(xn, yn), arrowprops=dict(arrowstyle="-|>,head_width=0.3,head_length=0.6", color=INK, lw=1.1)); a.text(xn, yn + 1.75e5, "N", ha="center", va="bottom", fontsize=9.5, fontweight="bold", color=INK)
-a.text(x0 - 6.4e5, y0 - 1.55e5, "Polyconic projection, SIRGAS 2000.\nBoundaries and lines: ANTT (2026)", ha="left", va="bottom", fontsize=7.4, color=MUTE, linespacing=1.2)
+a.text(x0 - 6.4e5, y0 - 1.55e5, "Polyconic projection, SIRGAS 2000.\nBoundaries and lines: ANTT geodata", ha="left", va="bottom", fontsize=7.4, color=MUTE, linespacing=1.2)
 # (b) curvas de taxa de predição
 b = fig.add_axes([0.672, 0.560, 0.318, 0.375])
 ROT = {"Expert rule (bands)": "Rule (FICO bands)", "Network-rate dummy": "Network-rate dummy", "Calibrated (track attributes)": "Logistic score", "Calibrated + accident history": "Logistic + history"}
